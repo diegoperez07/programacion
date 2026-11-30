@@ -90,3 +90,20 @@
 
 
 
+# programacion
+
+---
+
+| TEMA | Ejercicio | Enlace | Descripción |
+| ---- | --------- | ------ | ---|
+| 6    | 0         | [ejercicio0](FarenhaitACelsius.java) | 
+| 6    | 1         | [ejercicio1](salariosemanal.java) | 
+| 6    | 2         | [ejercicio2](volumencono.java) | 
+| 6    | 3         | [ejercicio3](volcilindro.java) | 
+| 6    | 4         | [ejercicio4](divprimos.java) | 
+| 6    | 5         | [ejercicio5](numamigos.java) | 
+
+
+
+
+
